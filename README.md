@@ -270,7 +270,7 @@ Teks lengkap lisensi dapat ditemukan pada file `LICENSE` di direktori utama repo
 ---
 
 <p align="center">
-  **INVENTARIS TOKO**
+  **CLIENT-SERVER**
   
   Developed by NexChannel · 2026
 </p>
