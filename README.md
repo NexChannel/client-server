@@ -2,15 +2,15 @@
 
 ### Implementasi Arsitektur Komunikasi Client dan Server
 
-\<p align="center">
-&#x20; \<strong>Sistem Komunikasi Terstruktur Berbasis Arsitektur Client-Server\</strong>
-\</p>
+<p align="center">
+  <strong>Sistem Komunikasi Terstruktur Berbasis Arsitektur Client-Server</strong>
+</p>
 
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/Architecture-Client--Server-blue](https://img.shields.io/badge/Architecture-Client--Server-blue)" alt="Architecture">
-&#x20; \<img src="[https://img.shields.io/badge/Repository-Public-success](https://img.shields.io/badge/Repository-Public-success)" alt="Repository">
-&#x20; \<img src="[https://img.shields.io/badge/Status-Development-orange](https://img.shields.io/badge/Status-Development-orange)" alt="Status">
-\</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Architecture-Client--Server-blue" alt="Architecture">
+  <img src="https://img.shields.io/badge/Repository-Public-success" alt="Repository">
+  <img src="https://img.shields.io/badge/Status-Development-orange" alt="Status">
+</p>
 
 ---
 
@@ -289,5 +289,8 @@ Teks lengkap lisensi dapat ditemukan pada file `LICENSE` di direktori utama repo
 Repository: [https://github.com/NexChannel/client-server](https://github.com/NexChannel/client-server)
 
 ---
-
-\<p align="center">   \<strong>CLIENT-SERVER\</strong>   \<br>   \<em>Structured Communication. Modular Development. Scalable Architecture.\</em>   \<br>\<br>   Developed by \<strong>NexChannel\</strong> \</p>
+<p align="center">
+  <strong>CLIENT-SERVER</strong> <br>
+  <em>Structured Communication. Modular Development. Scalable Architecture.</em> <br><br>
+  Developed by <strong>NexChannel</strong>
+</p>
